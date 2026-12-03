@@ -1,7 +1,23 @@
 {
   "_about": "Every Insights article, newest first. The blog index, the homepage Insights row and each article's More Insights section are built from this list. colorteam.io/publish adds new entries here.",
-  "featured": "verra-building-a-skincare-identity-around-simplicity",
+  "featured": "calabash-building-a-family-finance-brand-beyond-the-transaction",
   "articles": [
+    {
+      "slug": "calabash-building-a-family-finance-brand-beyond-the-transaction",
+      "title": "Calabash: Building a Family Finance Brand Beyond the Transaction",
+      "category": "Insight",
+      "cover": "/img/articles/calabash-building-a-family-finance-brand-beyond-the-transaction/mx7m2176-cover.webp",
+      "card": "How Colorteam approached the branding of a family finance app by starting with the people and relationships behind the product.",
+      "homepage": true,
+      "date": "2026-12-03",
+      "feature": {
+        "title": "Calabash: Building a Family Finance Brand Beyond the Transaction",
+        "dek": "How Colorteam approached the branding of a family finance app by starting with the people and relationships behind the product.",
+        "readTime": "5 min read",
+        "stats": [],
+        "cta": "Read the article"
+      }
+    },
     {
       "slug": "verra-building-a-skincare-identity-around-simplicity",
       "title": "VERRA: Building a Skincare Identity Around Simplicity",
