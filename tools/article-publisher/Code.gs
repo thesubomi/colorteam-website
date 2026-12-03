@@ -25,7 +25,7 @@ const IMG_DIR = 'public/img/articles/';
 const MAX_FILES = 24;
 const MAX_FILE_BYTES = 8 * 1024 * 1024;
 const BLOCK_TYPES = ['lead', 'p', 'h2', 'h3', 'quote', 'ul', 'ol', 'img'];
-const CATEGORIES = ['Insight', 'Brand identity', 'Case study'];
+const CATEGORIES = ['Insight', 'Brand Identity', 'Case study'];
 
 function doGet() {
   try {
