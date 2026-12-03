@@ -32,6 +32,25 @@ const ogImage = new URL(image, Astro.site);
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+    <!-- Google Analytics 4 (G-JLM5Y2HTN4). Loads only after the visitor accepts analytics cookies in the HubSpot cookie banner. -->
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      (function () {
+        var loaded = false;
+        (window._hsp = window._hsp || []).push(['addPrivacyConsentListener', function (consent) {
+          var ok = consent && (consent.allowed || (consent.categories && consent.categories.analytics));
+          if (!ok || loaded) return;
+          loaded = true;
+          gtag('js', new Date());
+          gtag('config', 'G-JLM5Y2HTN4', { cookie_expires: 15552000 });
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-JLM5Y2HTN4';
+          document.head.appendChild(s);
+        }]);
+      })();
+    </script>
     <!-- HubSpot tracking (portal 145992220, EU data centre): page views, traffic sources, UTM campaigns -->
     <script is:inline type="text/javascript" id="hs-script-loader" async defer src="https://js-eu1.hs-scripts.com/145992220.js"></script>
   </head>
