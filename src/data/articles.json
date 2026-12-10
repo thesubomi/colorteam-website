@@ -1,7 +1,23 @@
 {
   "_about": "Every Insights article, newest first. The blog index, the homepage Insights row and each article's More Insights section are built from this list. colorteam.io/publish adds new entries here.",
-  "featured": "calabash-building-a-family-finance-brand-beyond-the-transaction",
+  "featured": "could-the-design-of-an-app-change-the-way-a-child-experiences-learning",
   "articles": [
+    {
+      "slug": "could-the-design-of-an-app-change-the-way-a-child-experiences-learning",
+      "title": "Could the Design of an App Change the Way a Child Experiences Learning?",
+      "category": "Insight",
+      "cover": "/img/articles/could-the-design-of-an-app-change-the-way-a-child-experiences-learning/mxhmw6oy-cover.webp",
+      "card": "Designing Daftari: a learning brand built around the children traditional digital learning experiences often overlook.",
+      "homepage": true,
+      "date": "2026-12-10",
+      "feature": {
+        "title": "Could the Design of an App Change the Way a Child Experiences Learning?",
+        "dek": "Designing Daftari: a learning brand built around the children traditional digital learning experiences often overlook.",
+        "readTime": "8 min read",
+        "stats": [],
+        "cta": "Read the article"
+      }
+    },
     {
       "slug": "calabash-building-a-family-finance-brand-beyond-the-transaction",
       "title": "Calabash: Building a Family Finance Brand Beyond the Transaction",
