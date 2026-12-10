@@ -34,6 +34,14 @@ const ogImage = new URL(image, Astro.site);
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
     <!-- HubSpot tracking (portal 145992220, EU data centre): page views, traffic sources, UTM campaigns -->
     <script is:inline type="text/javascript" id="hs-script-loader" async defer src="https://js-eu1.hs-scripts.com/145992220.js"></script>
+    <!-- Google Analytics 4 (Colorteam Studio) -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-9PKMRXNKJQ"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-9PKMRXNKJQ');
+    </script>
   </head>
   <body data-page={page}>
     <div>

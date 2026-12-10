@@ -1,0 +1,482 @@
+---
+// Colorteam Studio Waitlist — Section 2 (directly below Hero on colorteam.io)
+// Locked D45 spec: single form, no Studio toggle on home page until Mon 11 Jan 2027.
+// Posts cross-origin to https://colorteam-waitlist.pages.dev/api/join (D1 + HubSpot EU portal 145992220).
+---
+<section class="section ct-studio-wl" id="studio-waitlist" aria-labelledby="ct-wl-heading">
+  <div class="container w-layout-blockcontainer">
+    <div class="ct-wl-shell">
+      <div class="ct-wl-copy">
+        <div class="ct-wl-eyebrow">
+          <span class="ct-wl-pill">Colorteam Studio · Founding 20</span>
+        </div>
+        <h2 class="ct-wl-h2" id="ct-wl-heading">
+          Your brand, on every channel, without the <em>back and forth</em>.
+        </h2>
+        <p class="ct-wl-lead">
+          Upload your brand guidelines, turn them into a week of on-brand stills and carousels,
+          approve from your phone in one tap, and download your publishing pack.
+        </p>
+
+        <div class="ct-wl-f20">
+          <div class="ct-wl-f20-title">Founding 20 workspaces</div>
+          <ul class="ct-wl-perks">
+            <li><span>Lock your launch monthly price for <strong>12 months</strong></span></li>
+            <li><span><strong>50% off</strong> the one-time Setup or Brand Foundation fee</span></li>
+            <li><span>Private <strong>90-day feedback group</strong> with Subomi (30-day check-in &amp; testimonial if happy)</span></li>
+          </ul>
+          <p class="ct-wl-fine">
+            Confirm your spot by 31 Jan to keep Founding 20 terms.
+          </p>
+        </div>
+      </div>
+
+      <form class="ct-wl-card" id="ct-wl-form" novalidate>
+        <div class="ct-wl-card-head">
+          <h3>Join the Studio waitlist</h3>
+          <span>20-min demo invite sent by email</span>
+        </div>
+
+        <label class="ct-wl-lbl" for="ct-wl-name">Your name *</label>
+        <input class="ct-wl-in" id="ct-wl-name" name="name" type="text" required autocomplete="name" maxlength="80" placeholder="Jane Doe" />
+
+        <label class="ct-wl-lbl" for="ct-wl-email">Work email *</label>
+        <input class="ct-wl-in" id="ct-wl-email" name="email" type="email" required autocomplete="email" maxlength="160" placeholder="jane@company.com" />
+
+        <div class="ct-wl-row2">
+          <div>
+            <label class="ct-wl-lbl" for="ct-wl-company">Company *</label>
+            <input class="ct-wl-in" id="ct-wl-company" name="company" type="text" required maxlength="120" placeholder="Acme Inc." />
+          </div>
+          <div>
+            <label class="ct-wl-lbl" for="ct-wl-role">Role</label>
+            <input class="ct-wl-in" id="ct-wl-role" name="role" type="text" maxlength="80" placeholder="Founder, Head of Brand…" />
+          </div>
+        </div>
+
+        <label class="ct-wl-lbl">Do you already have brand guidelines? *</label>
+        <div class="ct-wl-choice" role="radiogroup" aria-label="Do you already have brand guidelines?">
+          <label class="ct-wl-opt">
+            <input type="radio" name="has_guidelines" value="yes" required />
+            <span>Yes, we have guidelines</span>
+          </label>
+          <label class="ct-wl-opt">
+            <input type="radio" name="has_guidelines" value="no" required />
+            <span>No, we need Brand Foundation</span>
+          </label>
+        </div>
+
+        <input class="ct-wl-hp" id="ct-wl-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <button class="ct-wl-btn" id="ct-wl-btn" type="submit">Join the waitlist</button>
+        <div class="ct-wl-msg" id="ct-wl-msg" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<style>
+  .ct-studio-wl {
+    position: relative;
+    background:
+      radial-gradient(640px 360px at 8% 12%, rgba(242, 176, 205, 0.24), transparent 68%),
+      radial-gradient(560px 320px at 92% 88%, rgba(211, 238, 143, 0.22), transparent 70%),
+      #F5F4EF;
+    color: #0B0B0D;
+    padding: clamp(56px, 7vw, 104px) 0;
+    border-top: 1px solid #DEDCD0;
+    border-bottom: 1px solid #DEDCD0;
+  }
+  .ct-wl-shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    gap: clamp(32px, 5vw, 72px);
+    align-items: center;
+  }
+  .ct-wl-eyebrow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .ct-wl-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 7px 16px;
+    border-radius: 999px;
+    background: #D3EE8F;
+    color: #0B0B0D;
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+  .ct-wl-date {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(11, 11, 13, 0.16);
+    background: rgba(251, 251, 251, 0.72);
+    color: #57554D;
+    font-size: 12.5px;
+    font-weight: 500;
+  }
+  .ct-wl-h2 {
+    font-family: var(--font, "Inter", sans-serif);
+    font-size: clamp(34px, 4.4vw, 56px);
+    line-height: 1.06;
+    letter-spacing: -0.038em;
+    font-weight: 700;
+    color: #0B0B0D;
+    margin: 0 0 18px;
+  }
+  .ct-wl-h2 em {
+    font-family: "Newsreader", Georgia, serif;
+    font-style: italic;
+    font-weight: 500;
+    color: #0B0B0D;
+  }
+  .ct-wl-lead {
+    font-size: clamp(16px, 1.3vw, 18px);
+    line-height: 1.58;
+    color: #57554D;
+    max-width: 48ch;
+    margin: 0 0 26px;
+  }
+  .ct-wl-f20 {
+    background: rgba(251, 251, 251, 0.78);
+    border: 1px solid #DEDCD0;
+    border-radius: 18px;
+    padding: 18px 20px;
+    max-width: 52ch;
+  }
+  .ct-wl-f20-title {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: #0B0B0D;
+    margin-bottom: 10px;
+  }
+  .ct-wl-perks {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 8px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #1A1820;
+  }
+  .ct-wl-perks li {
+    display: flex;
+    gap: 9px;
+    align-items: baseline;
+  }
+  .ct-wl-perks li::before {
+    content: "✓";
+    color: #1F7A4D;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .ct-wl-fine {
+    margin: 12px 0 0;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: #57554D;
+  }
+  .ct-wl-card {
+    background: #FBFBFB;
+    border: 1px solid #DEDCD0;
+    border-radius: 20px;
+    padding: clamp(22px, 3vw, 32px);
+    box-shadow: 0 18px 48px rgba(11, 11, 13, 0.05);
+  }
+  .ct-wl-card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 18px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #ECEAE2;
+  }
+  .ct-wl-card-head h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: #0B0B0D;
+  }
+  .ct-wl-card-head span {
+    font-size: 12.5px;
+    color: #57554D;
+  }
+  .ct-wl-lbl {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: #57554D;
+    margin: 14px 0 6px;
+  }
+  .ct-wl-card .ct-wl-lbl:first-of-type,
+  .ct-wl-row2 .ct-wl-lbl {
+    margin-top: 0;
+  }
+  .ct-wl-row2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 14px;
+  }
+  .ct-wl-in {
+    width: 100%;
+    padding: 11px 13px;
+    font-size: 15px;
+    line-height: 1.4;
+    color: #0B0B0D;
+    background: #FFFFFF;
+    border: 1px solid rgba(11, 11, 13, 0.16);
+    border-radius: 12px;
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+  }
+  .ct-wl-in:focus {
+    outline: none;
+    border-color: #0B0B0D;
+    box-shadow: 0 0 0 3px rgba(242, 176, 205, 0.35);
+  }
+  .ct-wl-choice {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .ct-wl-opt {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    border: 1px solid rgba(11, 11, 13, 0.16);
+    border-radius: 12px;
+    background: #FFFFFF;
+    color: #0B0B0D;
+    font-size: 13.5px;
+    line-height: 1.35;
+    cursor: pointer;
+    transition: border-color 0.16s ease, background 0.16s ease;
+  }
+  .ct-wl-opt:has(input:checked) {
+    border-color: #0B0B0D;
+    background: #F5F4EF;
+  }
+  .ct-wl-opt input {
+    accent-color: #0B0B0D;
+    flex-shrink: 0;
+  }
+  .ct-wl-hp {
+    position: absolute;
+    left: -9999px;
+  }
+  .ct-wl-btn {
+    width: 100%;
+    height: 48px;
+    margin-top: 20px;
+    border: 0;
+    border-radius: 999px;
+    background: #0B0B0D;
+    color: #FBFBFB;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.16s ease, opacity 0.16s ease, background 0.16s ease;
+  }
+  .ct-wl-btn:hover {
+    background: #1A1820;
+    transform: translateY(-1px);
+  }
+  .ct-wl-btn[disabled] {
+    opacity: 0.55;
+    cursor: default;
+    transform: none;
+  }
+  .ct-wl-msg {
+    margin-top: 16px;
+    font-size: 14px;
+    line-height: 1.5;
+    display: none;
+  }
+  .ct-wl-msg.ok {
+    display: block;
+    background: #F5F4EF;
+    border: 1px solid #C9DFBF;
+    border-radius: 16px;
+    padding: 22px 20px;
+    color: #0B0B0D;
+    text-align: center;
+  }
+  .ct-wl-msg.err {
+    display: block;
+    background: #FDF2F2;
+    border: 1px solid #F3C6C6;
+    border-radius: 12px;
+    padding: 12px 14px;
+    color: #B42318;
+    text-align: center;
+  }
+  .ct-wl-msg :global(.ct-wl-ok-top) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .ct-wl-msg :global(.ct-wl-ok-ico) {
+    width: 32px;
+    height: 32px;
+    border-radius: 999px;
+    background: #D3EE8F;
+    color: #0B0B0D;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  .ct-wl-msg :global(.ct-wl-ok-title) {
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #0B0B0D;
+  }
+  .ct-wl-msg :global(.ct-wl-ok-body) {
+    margin: 0 auto;
+    max-width: 38ch;
+    font-size: 13.5px;
+    line-height: 1.55;
+    color: #57554D;
+  }
+  .ct-wl-msg :global(.ct-wl-ok-cta) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin: 16px auto 0;
+    padding: 12px 24px;
+    border-radius: 999px;
+    background: #D3EE8F;
+    color: #0B0B0D !important;
+    font-size: 14.5px;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: transform 0.16s ease, filter 0.16s ease;
+  }
+  .ct-wl-msg :global(.ct-wl-ok-cta:hover) {
+    filter: brightness(0.96);
+    transform: translateY(-1px);
+  }
+  @media (max-width: 960px) {
+    .ct-wl-shell {
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (max-width: 560px) {
+    .ct-wl-row2,
+    .ct-wl-choice {
+      grid-template-columns: 1fr;
+    }
+    .ct-wl-card-head {
+      flex-direction: column;
+      gap: 4px;
+    }
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    var ENDPOINT = 'https://colorteam-waitlist.pages.dev/api/join';
+    var form = document.getElementById('ct-wl-form');
+    var btn = document.getElementById('ct-wl-btn');
+    var msg = document.getElementById('ct-wl-msg');
+    if (!form) return;
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      msg.className = 'ct-wl-msg';
+      msg.textContent = '';
+      var nameEl = document.getElementById('ct-wl-name');
+      var emailEl = document.getElementById('ct-wl-email');
+      var compEl = document.getElementById('ct-wl-company');
+      var roleEl = document.getElementById('ct-wl-role');
+      var hpEl = document.getElementById('ct-wl-website');
+      var g = form.querySelector('input[name="has_guidelines"]:checked');
+      if (!nameEl.value.trim() || !emailEl.value.trim() || !compEl.value.trim() || !g) {
+        msg.className = 'ct-wl-msg err';
+        msg.textContent = 'Please complete the required fields.';
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = 'Joining\u2026';
+      try {
+        var res = await fetch(ENDPOINT, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({
+            name: nameEl.value.trim(),
+            email: emailEl.value.trim(),
+            company: compEl.value.trim(),
+            role: roleEl.value.trim(),
+            has_guidelines: g.value,
+            website: hpEl.value,
+            source: new URLSearchParams(location.search).get('utm_source') || location.hostname || 'colorteam.io'
+          })
+        });
+        var data = await res.json().catch(function () { return {}; });
+        if (data.ok) {
+          msg.className = 'ct-wl-msg ok';
+          msg.textContent = '';
+          var top = document.createElement('div');
+          top.className = 'ct-wl-ok-top';
+          var ico = document.createElement('span');
+          ico.className = 'ct-wl-ok-ico';
+          ico.textContent = '\u2713';
+          var title = document.createElement('span');
+          title.className = 'ct-wl-ok-title';
+          title.textContent = data.duplicate ? 'You\u2019re already on the waitlist' : 'You\u2019re on the waitlist';
+          top.appendChild(ico);
+          top.appendChild(title);
+          msg.appendChild(top);
+
+          var body = document.createElement('p');
+          body.className = 'ct-wl-ok-body';
+          var routeTxt = data.route === 'studio_setup'
+            ? ' We noted you already have brand guidelines (Studio Setup route).'
+            : data.route === 'brand_foundation'
+              ? ' We noted you need a Brand Foundation first.'
+              : '';
+          body.textContent = data.duplicate
+            ? 'We kept your original spot in line. Book your 20-minute demo call with Subomi below if you haven\u2019t yet.'
+            : 'Check your inbox for your confirmation.' + routeTxt + ' Ready now? Lock in your 20-minute demo call with Subomi below.';
+          msg.appendChild(body);
+
+          var bookUrl = data.booking_url || 'https://calendar.app.google/JDvFbSc43gFYbNmG8';
+          var a = document.createElement('a');
+          a.className = 'ct-wl-ok-cta';
+          a.href = bookUrl;
+          a.target = '_blank';
+          a.rel = 'noopener';
+          a.textContent = 'Book your 20-min demo call \u2192';
+          msg.appendChild(a);
+          form.reset();
+        } else {
+          msg.className = 'ct-wl-msg err';
+          msg.textContent = data.error || 'Something went wrong \u2014 please try again.';
+        }
+      } catch (_) {
+        msg.className = 'ct-wl-msg err';
+        msg.textContent = 'Network hiccup \u2014 please try again.';
+      }
+      btn.disabled = false;
+      btn.textContent = 'Join the waitlist';
+    });
+  })();
+</script>
