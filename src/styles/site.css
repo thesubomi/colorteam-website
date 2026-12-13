@@ -925,6 +925,7 @@ h1,h2,h3,.inner-title,.growth-title,.plan-title,.work-title,.about-v1-right-titl
 .ct-pack-steps{margin:16px 0 0;padding-left:22px;display:flex;flex-direction:column;gap:16px;font-size:16px;line-height:1.45;font-weight:500;color:var(--warm-grey)}
 .ct-pack-steps b{color:var(--ink)}
 .ct-packs-note{max-width:640px;margin:24px auto 0;text-align:center;color:var(--warm-grey);font-size:15px;font-weight:500}
+.ct-packs-more{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 @media (max-width:991px){.ct-pack-grid{grid-template-columns:1fr 1fr}.ct-pack-grid.is-two{grid-template-columns:1fr}}
 @media (max-width:767px){.ct-pack-grid{grid-template-columns:1fr}.ct-pack-field{padding:16px;border-radius:28px}.ct-pack{padding:22px}.ct-pack-price{font-size:34px}}
 .ct-pack,.ct-pack-steps{text-align:left}

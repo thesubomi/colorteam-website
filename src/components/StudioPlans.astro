@@ -1,0 +1,106 @@
+---
+// Colorteam Studio plans. Moved here from the Studio app's in-app Pricing page (Team Sync 11 Dec, D54).
+// Figures are the Studio V1 Source of Truth as shipped in the app on 11 Dec (commit 2f51d3a in the app repo).
+const tiers = [
+  {
+    name: "Core", price: "$149", setup: "$330", hot: false, soon: false,
+    for: "For founders who will make their own posts from designer-built templates.",
+    month: ["Designer-built templates (stills and carousels)", "Up to 12 posts downloaded each month", "Content calendar (you build it)", "Editing on desktop and mobile", "Review and approval, including mobile", "Instagram grid preview", "Downloads sized for each channel"],
+    cta: "Join the waitlist",
+  },
+  {
+    name: "Growth", price: "$349", setup: "$490", hot: true, soon: false,
+    for: "For teams who want Swatch AI help and a content calendar built for them each month.",
+    month: ["Everything in Core", "Up to 24 posts downloaded each month", "1 content calendar built by Colorteam each month", "Swatch AI captions in your brand voice", "Swatch AI month plan from one brief", "Review and approval, including mobile", "Instagram grid preview and sized downloads"],
+    cta: "Join the waitlist",
+  },
+  {
+    name: "Max", price: "Coming soon", setup: "", hot: false, soon: true,
+    for: "Max returns when video ships in 2027, with video and a calendar built by Colorteam every month.",
+    month: ["Video templates and workflows (2027)", "Monthly content calendar built by Colorteam", "Join the waitlist to hear when Max opens"],
+    cta: "Join the Max waitlist",
+  },
+];
+const waitlist = "/#studio-waitlist";
+---
+<section class="section ct-plans" id="studio-plans" aria-labelledby="ct-plans-h">
+  <div class="container w-layout-blockcontainer">
+    <div class="ct-plans-head">
+      <span class="ct-plans-pill">Colorteam Studio</span>
+      <h2 class="ct-plans-h" id="ct-plans-h">Your brand, turned into a <em>content system.</em></h2>
+      <p class="ct-plans-p">Every customer pays a one-time fee to get started (Studio Setup or a Brand Foundation), then a monthly plan. All prices in USD. Studio goes live 11 January 2027.</p>
+    </div>
+
+    <div class="ct-plans-tiers">
+      {tiers.map((t) => (
+        <article class:list={["ct-plans-tier", { hot: t.hot }]}>
+          <div class="ct-plans-tier-h">
+            <h3>{t.name}</h3>
+            {t.soon ? <span class="ct-plans-tag">Coming soon</span> : t.hot && <span class="ct-plans-tag lime">Swatch AI</span>}
+          </div>
+          <div class="ct-plans-price"><b>{t.price}</b>{!t.soon && <span>/ month</span>}</div>
+          <div class="ct-plans-fee">{t.soon ? "Waitlist open · no price yet" : `+ ${t.setup} Studio Setup (if you have guidelines), or a Brand Foundation`}</div>
+          <p class="ct-plans-for">{t.for}</p>
+          <div class="ct-plans-label">{t.soon ? "What is coming" : "Every month"}</div>
+          <ul class="ct-plans-list">{t.month.map((x) => <li>{x}</li>)}</ul>
+          <a class:list={["ct-plans-btn", { primary: t.hot }]} href={waitlist}>{t.cta}</a>
+        </article>
+      ))}
+    </div>
+
+    <div class="ct-plans-two">
+      <div class="ct-plans-box">
+        <h3>No brand yet? Brand Foundation (one time)</h3>
+        <p><b>Individual: $999.</b> For founders, creators and personal brands. First iteration in 3 to 4 working days.</p>
+        <p><b>Business: $3,999.</b> For startups and companies building a company brand. First iteration in 5 to 7 working days.</p>
+        <p class="ct-plans-note">Every Foundation delivers a complete brand, logo included, with 2 revision rounds (extra rounds $100 each). Pairs with Core or Growth.</p>
+      </div>
+      <div class="ct-plans-box dark">
+        <h3>Waitlist launch offer</h3>
+        <p>Join the waitlist and start by <b>31 January 2027</b>: <b>20% off your monthly plan</b> for your first three months.</p>
+        <p class="ct-plans-note">Brand Foundation and Studio Setup fees stay at full price. You only pay after your 30-minute demo.</p>
+        <a class="ct-plans-btn primary" href={waitlist}>Join the waitlist</a>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+  .ct-plans { background: radial-gradient(640px 360px at 8% 10%, rgba(242,176,205,.22), transparent 68%), radial-gradient(560px 320px at 92% 92%, rgba(211,238,143,.22), transparent 70%), #F5F4EF; color: #0B0B0D; padding: clamp(56px, 7vw, 104px) 0; }
+  .ct-plans-head { max-width: 760px; margin: 0 auto clamp(28px, 4vw, 44px); text-align: center; }
+  .ct-plans-pill { display: inline-flex; padding: 7px 16px; border-radius: 999px; background: #D3EE8F; font-size: 13.5px; font-weight: 600; letter-spacing: -0.01em; }
+  .ct-plans-h { margin: 18px 0 14px; font-size: clamp(32px, 4.2vw, 54px); line-height: 1.06; letter-spacing: -0.038em; font-weight: 700; color: #0B0B0D; }
+  .ct-plans-h em { font-family: "Newsreader", Georgia, serif; font-style: italic; font-weight: 500; }
+  .ct-plans-p { margin: 0 auto; max-width: 60ch; color: #57554D; font-size: clamp(15.5px, 1.2vw, 17px); line-height: 1.55; text-wrap: balance; }
+  .ct-plans-tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
+  .ct-plans-tier { background: #FFFFFF; border: 1px solid #E3E1D8; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 12px; }
+  .ct-plans-tier.hot { border: 2px solid #0B0B0D; box-shadow: 0 22px 48px rgba(11,11,13,.10); }
+  .ct-plans-tier-h { display: flex; align-items: center; gap: 10px; }
+  .ct-plans-tier-h h3 { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.03em; }
+  .ct-plans-tag { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; background: #F5F4EF; border: 1px solid #E3E1D8; }
+  .ct-plans-tag.lime { background: #D3EE8F; border-color: #D3EE8F; }
+  .ct-plans-price { display: flex; align-items: baseline; gap: 6px; }
+  .ct-plans-price b { font-size: 44px; font-weight: 700; letter-spacing: -0.045em; line-height: 1; }
+  .ct-plans-price span { color: #57554D; font-size: 15px; }
+  .ct-plans-fee { font-size: 13.5px; color: #57554D; margin-top: -4px; }
+  .ct-plans-for { margin: 0; font-size: 15px; line-height: 1.5; }
+  .ct-plans-label { margin-top: 4px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; color: #8A887E; }
+  .ct-plans-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 14.5px; line-height: 1.4; }
+  .ct-plans-list li { position: relative; padding-left: 22px; }
+  .ct-plans-list li::before { content: ""; position: absolute; left: 2px; top: .45em; width: 10px; height: 6px; border-left: 2px solid #0B0B0D; border-bottom: 2px solid #0B0B0D; transform: rotate(-45deg); }
+  .ct-plans-btn { margin-top: 8px; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid #0B0B0D; color: #0B0B0D; font-size: 15px; font-weight: 600; text-decoration: none; transition: transform .16s ease, background .16s ease; }
+  .ct-plans-btn:hover { transform: translateY(-1px); background: #0B0B0D; color: #FBFBFB; }
+  .ct-plans-btn.primary { background: #D3EE8F; border-color: #D3EE8F; }
+  .ct-plans-btn.primary:hover { background: #C6E27C; border-color: #C6E27C; color: #0B0B0D; }
+  .ct-plans-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 16px; }
+  .ct-plans-box { background: #FFFFFF; border: 1px solid #E3E1D8; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 10px; }
+  .ct-plans-box h3 { margin: 0 0 4px; font-size: 20px; font-weight: 700; letter-spacing: -0.025em; }
+  .ct-plans-box p { margin: 0; font-size: 15px; line-height: 1.5; color: #0B0B0D; }
+  .ct-plans-note { color: #57554D; font-size: 13.5px !important; }
+  .ct-plans-box .ct-plans-note { color: #57554D; }
+  .ct-plans-box.dark { background: #0B0B0D; border-color: #0B0B0D; color: #FBFBFB; }
+  .ct-plans-box.dark p { color: #FBFBFB; }
+  .ct-plans-box.dark b { color: #D3EE8F; }
+  .ct-plans-box.dark .ct-plans-note { color: #B9B7AE; }
+  .ct-plans-box.dark .ct-plans-btn { align-self: flex-start; }
+  @media (max-width: 991px) { .ct-plans-tiers { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin: 0 auto; } .ct-plans-two { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin: 16px auto 0; } }
+</style>
