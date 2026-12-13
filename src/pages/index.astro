@@ -8,45 +8,38 @@ const homeArticles = data.articles.filter((a) => a.homepage).slice(0, 3);
 <Base title="Colorteam | Design-led marketing agency" description="Colorteam, a design-led marketing agency that helps personal and business brands find their position in the market, reach the right audience, and grow revenue through sharp go-to-market execution." image="/img/og-2026.jpg" page="page-home" navCurrent="">
 <div class="ct-page" id="page-home">
 <!-- ===== <Hero /> ===== -->
-<section class="section hero" id="top"><div aria-hidden="true" class="ct-hero-bg"><div class="ct-glow g"></div><div class="ct-glow p"></div><div class="ct-glow w"></div><div class="ct-grid"></div><div class="ct-noise"></div></div><div class="container w-layout-blockcontainer"><div class="hero-wrapper"><div class="inner-top-wrap"><a class="sub-title-wrap ct-pill-link" href="#studio-waitlist"><div class="inner-sub-title">Introducing Colorteam Studio</div><img alt="" class="inner-icon" src="/img/icons/arrow-right-lime.svg"/></a><h2 class="inner-title">Design Beyond<br/><span class="ct-pink">Boundaries</span></h2><p class="inner-details">We help personal and business brands find their position in the market, reach the right audience, and grow revenue through sharp go-to-market execution.</p><div class="inner-button-wrap"><button type="button" class="watch-button w-inline-block" id="ct-view-demo-btn" style="border:0;cursor:pointer;background:transparent;padding:0"><div class="watch-btn-wrap"><img alt="" class="watch-icon" src="/img/icons/play.svg"/><div class="watch-btn-text">View Demo</div></div><div class="watch-btn-bg"></div></button></div></div><div class="hero-wrap ct-demo-stage" id="studio-demo"><div class="ct-demo-frame" id="ct-demo-frame"><video id="ct-demo-video" src="/video/studio-demo.mp4" autoplay muted loop playsinline preload="metadata"></video><button type="button" class="ct-demo-sound-pill" id="ct-demo-sound-pill" aria-label="Play Studio demo with sound"><span class="ct-demo-play-dot">▶</span><span>Play demo with sound</span></button></div><div class="ct-demo-actions"><a class="ct-demo-cta" href="#studio-waitlist">Join the Studio waitlist ↓</a><a class="ct-demo-sec" href="#work">See Our Work</a></div></div></div></div>
+<section class="section hero" id="top"><div aria-hidden="true" class="ct-hero-bg"><div class="ct-glow g"></div><div class="ct-glow p"></div><div class="ct-glow w"></div><div class="ct-grid"></div><div class="ct-noise"></div></div><div class="container w-layout-blockcontainer"><div class="hero-wrapper"><div class="inner-top-wrap"><span class="ct-hero-pill"><span class="ct-hero-pill-dot" aria-hidden="true"></span>On-brand in minutes</span><h1 class="inner-title">Introducing<br/><span class="ct-pink">Colorteam Studio</span></h1><p class="inner-details">A brand content system for startups, designer-built and AI-accelerated. Our designers build your templates, and you make on-brand posts from them in minutes, not days.</p><div class="inner-button-wrap"><a class="ct-hero-wl-btn" href="#studio-waitlist">Join the waitlist</a></div><p class="ct-hero-note">Waitlist open now. <strong>Studio goes live 11 January 2027.</strong></p></div><div class="hero-wrap ct-demo-stage" id="studio-demo"><div class="ct-demo-frame" id="ct-demo-frame"><video id="ct-demo-video" src="/video/studio-demo.mp4" poster="/video/studio-demo-poster.jpg" playsinline preload="metadata"></video><button type="button" class="ct-demo-play-btn" id="ct-demo-play-btn" aria-label="Play Studio demo"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11.1-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z" fill="#0B0B0D"/></svg></button></div></div></div></div>
 <style>
-  .ct-demo-stage { width: 100%; max-width: 1040px; margin: clamp(24px, 3.5vw, 44px) auto 0; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+  .ct-hero-pill { display: inline-flex; align-items: center; gap: 8px; padding: 6px 15px; border-radius: 999px; background: #D3EE8F; color: #0B0B0D; font-size: 13px; font-weight: 600; letter-spacing: -0.01em; margin-bottom: 18px; }
+  .ct-hero-pill-dot { width: 6px; height: 6px; border-radius: 999px; background: #0B0B0D; flex-shrink: 0; }
+  #page-home h1.inner-title { font-size: var(--h2); letter-spacing: var(--ls-2xl); margin-top: 0; }
+  .ct-hero-note { margin: 14px 0 0; font-size: 13.5px; font-weight: 400; color: #57554D; text-align: center; }
+  .ct-hero-note strong { font-weight: 600; color: #0B0B0D; }
+  .ct-hero-wl-btn { display: inline-flex; align-items: center; justify-content: center; padding: 14px 32px; border-radius: 999px; background: #D3EE8F; color: #0B0B0D; font-size: 15px; font-weight: 600; text-decoration: none; transition: transform 0.16s ease, filter 0.16s ease; }
+  .ct-hero-wl-btn:hover { transform: translateY(-1px); filter: brightness(0.95); }
+  .ct-demo-stage { width: 100%; max-width: 1040px; margin: clamp(24px, 3.5vw, 44px) auto 0; display: flex; flex-direction: column; align-items: center; }
   .ct-demo-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 22px; overflow: hidden; background: #0B0B0D; box-shadow: 0 32px 96px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.12); cursor: pointer; }
   .ct-demo-frame video { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .ct-demo-sound-pill { position: absolute; left: 50%; bottom: 24px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; border-radius: 999px; border: 0; background: #D3EE8F; color: #0B0B0D; font-family: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer; box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42); transition: transform 0.18s ease, filter 0.18s ease, opacity 0.2s ease; z-index: 2; }
-  .ct-demo-sound-pill:hover { transform: translateX(-50%) translateY(-2px); filter: brightness(0.96); }
-  .ct-demo-sound-pill.is-hidden { opacity: 0; pointer-events: none; }
-  .ct-demo-play-dot { font-size: 12px; line-height: 1; }
-  .ct-demo-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px; }
-  .ct-demo-cta { display: inline-flex; align-items: center; padding: 12px 26px; border-radius: 999px; background: #D3EE8F; color: #0B0B0D; font-size: 14.5px; font-weight: 600; text-decoration: none; transition: transform 0.16s ease, filter 0.16s ease; }
-  .ct-demo-cta:hover { transform: translateY(-1px); filter: brightness(0.96); }
-  .ct-demo-sec { display: inline-flex; align-items: center; padding: 12px 22px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.22); color: #FBFBFB; font-size: 14px; font-weight: 500; text-decoration: none; transition: border-color 0.16s ease, background 0.16s ease; }
-  .ct-demo-sec:hover { border-color: rgba(255, 255, 255, 0.5); background: rgba(255, 255, 255, 0.06); }
+  .ct-demo-play-btn { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 84px; height: 84px; border-radius: 999px; border: 0; background: #D3EE8F; color: #0B0B0D; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 18px 48px rgba(0, 0, 0, 0.42), 0 0 0 8px rgba(211, 238, 143, 0.22); transition: transform 0.18s ease, filter 0.18s ease, opacity 0.2s ease; z-index: 2; }
+  .ct-demo-play-btn:hover { transform: translate(-50%, -50%) scale(1.07); filter: brightness(0.96); }
+  .ct-demo-play-btn.is-hidden { opacity: 0; pointer-events: none; }
 </style>
 <script is:inline>
   (function () {
     var vid = document.getElementById('ct-demo-video');
     var frame = document.getElementById('ct-demo-frame');
-    var pill = document.getElementById('ct-demo-sound-pill');
-    var heroBtn = document.getElementById('ct-view-demo-btn');
-    if (!vid || !frame || !pill) return;
+    var playBtn = document.getElementById('ct-demo-play-btn');
+    if (!vid || !frame || !playBtn) return;
     function startWithSound() {
       vid.muted = false;
-      vid.loop = false;
       vid.controls = true;
       vid.currentTime = 0;
       vid.play().catch(function () {});
-      pill.classList.add('is-hidden');
+      playBtn.classList.add('is-hidden');
       frame.style.cursor = 'default';
     }
-    pill.addEventListener('click', function (e) { e.stopPropagation(); startWithSound(); });
-    frame.addEventListener('click', function () { if (vid.muted) startWithSound(); });
-    if (heroBtn) {
-      heroBtn.addEventListener('click', function () {
-        frame.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        startWithSound();
-      });
-    }
+    playBtn.addEventListener('click', function (e) { e.stopPropagation(); startWithSound(); });
+    frame.addEventListener('click', function () { if (vid.paused && !vid.controls) startWithSound(); });
   })();
 </script>
 </section>
