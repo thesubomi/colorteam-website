@@ -1,0 +1,394 @@
+{
+  "slug": "could-the-design-of-an-app-change-the-way-a-child-experiences-learning",
+  "title": "Could the Design of an App Change the Way a Child Experiences Learning?",
+  "description": "Designing Daftari: a learning brand built around the children traditional digital learning experiences often overlook.",
+  "dek": "Designing Daftari: a learning brand built around the children traditional digital learning experiences often overlook.",
+  "category": "Insight",
+  "tags": [
+    "Daftari",
+    "Education"
+  ],
+  "author": "Olasubomi Archibong",
+  "readTime": "8 min read",
+  "cover": "/img/articles/could-the-design-of-an-app-change-the-way-a-child-experiences-learning/mxhmw6oy-cover.webp",
+  "blocks": [
+    {
+      "type": "lead",
+      "text": "Designing Daftari: a learning brand built around the children traditional digital learning experiences often overlook."
+    },
+    {
+      "type": "p",
+      "text": "Imagine being six years old. You want to learn to read, so someone hands you a phone and opens a learning app."
+    },
+    {
+      "type": "p",
+      "text": "The first screen asks you to select a language. The next gives you written instructions. Then comes a prompt you cannot quite understand."
+    },
+    {
+      "type": "p",
+      "text": "You haven't started learning yet. You've already encountered a barrier."
+    },
+    {
+      "type": "p",
+      "text": "It sounds like a small design oversight. But for a child who is still developing their reading skills, it can be the difference between getting started and giving up before the first lesson."
+    },
+    {
+      "type": "p",
+      "text": "This is one of the contradictions at the heart of digital education: products designed to help children learn can sometimes assume that children already have the skills, resources and support needed to use them."
+    },
+    {
+      "type": "p",
+      "text": "And that raises a bigger question."
+    },
+    {
+      "type": "p",
+      "text": "What would a learning experience look like if it were designed around the child who needs the most help getting started?"
+    },
+    {
+      "type": "p",
+      "text": "That was the question behind Daftari, a foundational learning app concept developed by Colorteam."
+    },
+    {
+      "type": "p",
+      "text": "The problem isn't always the lesson. Sometimes it's everything around it."
+    },
+    {
+      "type": "p",
+      "text": "Digital learning has made educational content more accessible in many ways. But access to content and the ability to use it are not the same thing."
+    },
+    {
+      "type": "p",
+      "text": "Consider the conditions under which some children learn."
+    },
+    {
+      "type": "p",
+      "text": "A phone may be shared between several family members. Internet access may be unreliable. Storage space may be limited. A child may be learning in a language they do not speak at home. Their caregiver may want to follow their progress but struggle to navigate a text-heavy application."
+    },
+    {
+      "type": "p",
+      "text": "These aren't unusual edge cases to design around. They are central considerations when building for learners in low-access settings."
+    },
+    {
+      "type": "p",
+      "text": "There is also the question of feedback."
+    },
+    {
+      "type": "p",
+      "text": "When a child practises reading, who listens? Who helps them recognise a mistake and try again? Who notices when they are making progress?"
+    },
+    {
+      "type": "p",
+      "text": "A library of lessons can provide content, but learning is also about interaction, encouragement and knowing that someone is paying attention."
+    },
+    {
+      "type": "p",
+      "text": "This distinction shaped our approach to Daftari."
+    },
+    {
+      "type": "p",
+      "text": "Rather than begin with the question of what an education app should look like, we started with a more fundamental one: what does a child need to feel supported enough to begin?"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "The interface should not become another examination."
+      ]
+    },
+    {
+      "type": "img",
+      "src": "/img/articles/could-the-design-of-an-app-change-the-way-a-child-experiences-learning/mxhmw6oy-2.webp",
+      "alt": "Could the Design of an App Change the Way a Child Experiences Learning?: image"
+    },
+    {
+      "type": "p",
+      "text": "One of the first principles we established was that a child should not need to be a confident reader to navigate a product designed to teach them how to read."
+    },
+    {
+      "type": "p",
+      "text": "That meant thinking beyond conventional, text-heavy interfaces."
+    },
+    {
+      "type": "p",
+      "text": "Daftari was imagined as a voice-led, offline-first experience, designed to work on low-end phones and support children at different stages of literacy. Its proposed features included local-language voice packs, picture-led navigation and progress reports that caregivers could see and hear."
+    },
+    {
+      "type": "p",
+      "text": "The ambition was simple: reduce the number of things a child must already know or have before they can begin."
+    },
+    {
+      "type": "p",
+      "text": "But this thinking also influenced the brand."
+    },
+    {
+      "type": "p",
+      "text": "If the product was supposed to be patient, the identity couldn't feel demanding. If the experience was meant to be accessible, the visual language couldn't depend on complicated symbols or decorative details to communicate."
+    },
+    {
+      "type": "p",
+      "text": "We adopted a principle that guided the design decisions that followed:"
+    },
+    {
+      "type": "p",
+      "text": "Legible before beautiful."
+    },
+    {
+      "type": "p",
+      "text": "The identity had to remain recognisable on a small phone screen, in bright outdoor light and even after being compressed and forwarded through a messaging app."
+    },
+    {
+      "type": "p",
+      "text": "Beauty mattered. But it could never come at the expense of usability."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Listening is more than a feature. It's a brand idea."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "The most important insight behind Daftari wasn't about technology."
+    },
+    {
+      "type": "p",
+      "text": "It was about attention."
+    },
+    {
+      "type": "p",
+      "text": "A child learning something new needs room to make mistakes, try again and receive feedback without feeling embarrassed. They need an experience that responds to their effort rather than simply marking their answers right or wrong."
+    },
+    {
+      "type": "p",
+      "text": "That led us to the central brand idea:"
+    },
+    {
+      "type": "p",
+      "text": "Someone is listening."
+    },
+    {
+      "type": "p",
+      "text": "It became the foundation for how we thought about Daftari's personality."
+    },
+    {
+      "type": "p",
+      "text": "Patient, but never passive. Warm, but never patronising. Dependable, without making promises it couldn't support."
+    },
+    {
+      "type": "p",
+      "text": "Even the language had to reflect this."
+    },
+    {
+      "type": "p",
+      "text": "Instead of telling a child, \"Awesome job, superstar!\", the brand might say, \"You read that word. Try the next one.\""
+    },
+    {
+      "type": "p",
+      "text": "Instead of \"Oops, wrong!\", it might say, \"Almost. Listen again.\""
+    },
+    {
+      "type": "p",
+      "text": "The difference is subtle, but important. One praises a child in a general way. The other acknowledges what they have actually done and encourages them to continue."
+    },
+    {
+      "type": "p",
+      "text": "We wanted the brand to feel like a supportive learning companion, not a game trying to keep a child entertained."
+    },
+    {
+      "type": "p",
+      "text": "That distinction mattered particularly because Daftari was designed for children between six and fifteen. A six-year-old and a fifteen-year-old may have very different learning needs, but neither should have to use a brand that makes them feel small."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Designing for children doesn't mean designing something childish."
+      ]
+    },
+    {
+      "type": "img",
+      "src": "/img/articles/could-the-design-of-an-app-change-the-way-a-child-experiences-learning/mxhmw6oy-3.webp",
+      "alt": "Could the Design of an App Change the Way a Child Experiences Learning?: image"
+    },
+    {
+      "type": "p",
+      "text": "This was one of the more interesting challenges of the identity."
+    },
+    {
+      "type": "p",
+      "text": "A common visual language for children's products relies on bright primary colours, cartoon mascots, stars, badges and playful illustrations."
+    },
+    {
+      "type": "p",
+      "text": "There is nothing inherently wrong with these choices. But they are not the only way to communicate warmth, and they were not right for the brand we wanted to build."
+    },
+    {
+      "type": "p",
+      "text": "Daftari needed to feel welcoming to younger learners while remaining respectful of older ones. It also needed to earn the confidence of adults who would be deciding whether the product was safe and useful."
+    },
+    {
+      "type": "p",
+      "text": "So we looked elsewhere for inspiration."
+    },
+    {
+      "type": "p",
+      "text": "The visual direction drew from the familiarity of a well-made first exercise book: ruled lines, handwriting, tracing marks, the teacher's tick, plain paper and ink."
+    },
+    {
+      "type": "p",
+      "text": "Not to recreate an exercise book literally, but to translate what it represents."
+    },
+    {
+      "type": "p",
+      "text": "A place to begin. Room to practise. Permission to make mistakes. Evidence of progress."
+    },
+    {
+      "type": "p",
+      "text": "This gave us a visual foundation that felt connected to learning without relying on the usual education-brand clichés."
+    },
+    {
+      "type": "p",
+      "text": "The result was intended to be calm, structured and approachable. An identity with enough warmth for a younger learner, but enough restraint to grow with them."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "A global brand cannot look at the world through one language."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "There is another challenge with building a learning brand for different markets: consistency does not mean making everything look exactly the same everywhere."
+    },
+    {
+      "type": "p",
+      "text": "Daftari's proposed launch languages were English, French, Hindi, Spanish and Swahili. That meant the identity needed to work across different linguistic contexts and writing systems, including Latin and Devanagari scripts."
+    },
+    {
+      "type": "p",
+      "text": "A design that works beautifully in one language may become awkward or difficult to read in another. Words occupy different amounts of space. Letterforms have different structures. Cultural references do not always translate."
+    },
+    {
+      "type": "p",
+      "text": "We approached this through a core-and-local-layer system."
+    },
+    {
+      "type": "p",
+      "text": "The core identity would remain consistent: the logo, graphic elements, colour palette, typography and layout principles."
+    },
+    {
+      "type": "p",
+      "text": "The local layer could adapt: language, script, voice recordings, accents, examples and relevant visual references."
+    },
+    {
+      "type": "p",
+      "text": "This distinction allowed the brand to retain a recognisable identity without treating different audiences as though they were identical."
+    },
+    {
+      "type": "p",
+      "text": "It also reinforced an important principle: global design should not mean designing for one imagined universal user. It should mean creating a system flexible enough to respect different people and contexts."
+    },
+    {
+      "type": "ol",
+      "items": [
+        "Trust has to survive beyond the screen."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "For Daftari, children were the primary audience, but they were not the only people who mattered."
+    },
+    {
+      "type": "p",
+      "text": "Caregivers needed to know that their children were learning and that the product was trustworthy. Teachers needed materials that could extend their reach without adding unnecessary work. Schools and potential partners needed a brand that communicated credibility."
+    },
+    {
+      "type": "p",
+      "text": "That meant the identity had to work beyond the app icon."
+    },
+    {
+      "type": "p",
+      "text": "We explored how it could translate into learner screens, caregiver progress reports, shareable updates in family chats, teacher materials, community posters and other physical and digital touchpoints."
+    },
+    {
+      "type": "p",
+      "text": "One particularly important consideration was the caregiver report."
+    },
+    {
+      "type": "p",
+      "text": "A progress report is not useful simply because it contains information. The person receiving it must be able to understand it."
+    },
+    {
+      "type": "p",
+      "text": "For someone who reads slowly or is unfamiliar with the application, a dense block of text creates another barrier. Daftari's proposed report therefore considered pictures, simple visual indicators and a read-aloud control."
+    },
+    {
+      "type": "p",
+      "text": "Trust also required attention to authenticity. The concept included a consistent verification mark on reports and receipts, helping caregivers distinguish genuine updates from potentially misleading messages."
+    },
+    {
+      "type": "p",
+      "text": "These details might not be the most visually exciting parts of a brand identity. But they are often the parts that determine whether people feel confident using it."
+    },
+    {
+      "type": "p",
+      "text": "The real design challenge was deciding who should never feel left out."
+    },
+    {
+      "type": "p",
+      "text": "Daftari began with a question about access to learning. But the design challenge quickly became much broader."
+    },
+    {
+      "type": "p",
+      "text": "How do you make an identity legible without making it feel clinical? How do you make it warm without making it childish? How do you create consistency without erasing local differences? And how do you communicate trust without making promises the product has not yet earned?"
+    },
+    {
+      "type": "p",
+      "text": "There was no single visual trick that could answer all these questions."
+    },
+    {
+      "type": "p",
+      "text": "The work required us to think about the learner, the caregiver, the teacher and the conditions surrounding them before deciding what the brand should look like."
+    },
+    {
+      "type": "p",
+      "text": "That is what made Daftari an interesting identity project for us at Colorteam."
+    },
+    {
+      "type": "p",
+      "text": "It was a reminder that good design is not simply about making something attractive to its intended audience. It is about understanding what that audience needs, what might stand in their way and what the experience should make possible."
+    },
+    {
+      "type": "img",
+      "src": "/img/articles/could-the-design-of-an-app-change-the-way-a-child-experiences-learning/mxhmw6oy-4.webp",
+      "alt": "Could the Design of an App Change the Way a Child Experiences Learning?: image"
+    },
+    {
+      "type": "p",
+      "text": "A child should not have to be a confident reader to begin learning. They should not need a personal device or a perfect internet connection to feel included. And they should not have to use a product that treats their circumstances as a measure of their ability."
+    },
+    {
+      "type": "p",
+      "text": "A brand should never make its audience feel like a problem to be solved."
+    },
+    {
+      "type": "p",
+      "text": "Children should be shown as capable learners. Their circumstances should inform the design, not define their worth."
+    },
+    {
+      "type": "p",
+      "text": "That is the thinking behind Daftari."
+    },
+    {
+      "type": "p",
+      "text": "Every child's first page."
+    }
+  ],
+  "cta": {
+    "title": "Ready to build a brand people remember?",
+    "text": "Book a call and we will show you how Colorteam can help."
+  },
+  "date": "2026-12-10",
+  "hero": {
+    "src": "/img/articles/could-the-design-of-an-app-change-the-way-a-child-experiences-learning/mxhmw6oy-1.webp",
+    "alt": "Could the Design of an App Change the Way a Child Experiences Learning?"
+  }
+}

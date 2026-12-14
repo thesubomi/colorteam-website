@@ -1,12 +1,44 @@
 {
   "_about": "Every Insights article, newest first. The blog index, the homepage Insights row and each article's More Insights section are built from this list. colorteam.io/publish adds new entries here.",
-  "featured": "verra-building-a-skincare-identity-around-simplicity",
+  "featured": "could-the-design-of-an-app-change-the-way-a-child-experiences-learning",
   "articles": [
+    {
+      "slug": "could-the-design-of-an-app-change-the-way-a-child-experiences-learning",
+      "title": "Could the Design of an App Change the Way a Child Experiences Learning?",
+      "category": "Insight",
+      "cover": "/img/articles/could-the-design-of-an-app-change-the-way-a-child-experiences-learning/mxhmw6oy-cover.webp",
+      "card": "Designing Daftari: a learning brand built around the children traditional digital learning experiences often overlook.",
+      "homepage": true,
+      "date": "2026-12-10",
+      "feature": {
+        "title": "Could the Design of an App Change the Way a Child Experiences Learning?",
+        "dek": "Designing Daftari: a learning brand built around the children traditional digital learning experiences often overlook.",
+        "readTime": "8 min read",
+        "stats": [],
+        "cta": "Read the article"
+      }
+    },
+    {
+      "slug": "calabash-building-a-family-finance-brand-beyond-the-transaction",
+      "title": "Calabash: Building a Family Finance Brand Beyond the Transaction",
+      "category": "Brand Identity",
+      "cover": "/img/articles/calabash-building-a-family-finance-brand-beyond-the-transaction/cover-v2.webp",
+      "card": "How Colorteam approached the branding of a family finance app by starting with the people and relationships behind the product.",
+      "homepage": true,
+      "date": "2026-12-03",
+      "feature": {
+        "title": "Calabash: Building a Family Finance Brand Beyond the Transaction",
+        "dek": "How Colorteam approached the branding of a family finance app by starting with the people and relationships behind the product.",
+        "readTime": "5 min read",
+        "stats": [],
+        "cta": "Read the article"
+      }
+    },
     {
       "slug": "verra-building-a-skincare-identity-around-simplicity",
       "title": "VERRA: Building a Skincare Identity Around Simplicity",
-      "category": "Brand identity",
-      "cover": "/img/cover-verra.webp",
+      "category": "Brand Identity",
+      "cover": "/img/cover-verra-v2.webp",
       "card": "A skincare identity where premium doesn't mean excessive: type, palette and packaging built as one system.",
       "homepage": true,
       "date": "2026-11-26",
