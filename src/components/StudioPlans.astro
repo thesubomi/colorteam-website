@@ -32,8 +32,8 @@ const Wrap = embedded ? "div" : "section";
     {embedded && <p class="ct-plans-embed-p">Every customer pays a one-time fee to get started (Studio Setup or a Brand Foundation), then a monthly plan. All prices in USD. Studio goes live 11 January 2027.</p>}
     {!embedded && <div class="ct-plans-head">
       <span class="ct-plans-pill">Colorteam Studio</span>
-      <h2 class="ct-plans-h" id="ct-plans-h">{landing ? <>Three entry points into <em>the Studio.</em></> : <>Your brand, turned into a <em>content system.</em></>}</h2>
-      <p class="ct-plans-p">{landing ? "Choose the one that works best for you. Every customer pays a one-time fee to get started (Studio Setup or a Brand Foundation), then a monthly plan. All prices in USD. Studio goes live 11 January 2027." : "Every customer pays a one-time fee to get started (Studio Setup or a Brand Foundation), then a monthly plan. All prices in USD. Studio goes live 11 January 2027."}</p>
+      <h2 class="ct-plans-h" id="ct-plans-h">{landing ? <>Three entry points<br /><em>into the Studio.</em></> : <>Your brand, turned into a <em>content system.</em></>}</h2>
+      <p class="ct-plans-p">{landing ? <>Choose the one that works best for you. Every customer pays a one-time fee to get started (Studio Setup or a Brand Foundation), then a monthly plan. All prices in USD. <strong>Studio goes live 11 January 2027.</strong></> : <>Every customer pays a one-time fee to get started (Studio Setup or a Brand Foundation), then a monthly plan. All prices in USD. <strong>Studio goes live 11 January 2027.</strong></>}</p>
     </div>}
 
     <div class="ct-plans-tiers">
@@ -79,6 +79,7 @@ const Wrap = embedded ? "div" : "section";
   .ct-plans-h { margin: 18px 0 14px; font-size: clamp(32px, 4.2vw, 54px); line-height: 1.06; letter-spacing: -0.038em; font-weight: 700; color: #0B0B0D; }
   .ct-plans-h em { font-family: "Newsreader", Georgia, serif; font-style: italic; font-weight: 500; }
   .ct-plans-p { margin: 0 auto; max-width: 60ch; color: #57554D; font-size: clamp(15.5px, 1.2vw, 17px); line-height: 1.55; text-wrap: balance; }
+  .ct-plans-p strong { font-weight: 700; color: #0B0B0D; }
   .ct-plans-tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
   .ct-plans-tier { background: #FFFFFF; border: 1px solid #E3E1D8; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 12px; }
   .ct-plans-tier.hot { border: 2px solid #0B0B0D; box-shadow: 0 22px 48px rgba(11,11,13,.10); }
