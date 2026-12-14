@@ -1,14 +1,47 @@
 ---
-// One pricing page for Colorteam (Team Sync 11 Dec, D54): Studio plans first, then the agency packages.
+// One pricing page for Colorteam (Team Sync 11 Dec, D54; hero buttons fixed 14 Dec, D66): Studio plans first, then the agency packages.
 // The Studio app no longer has its own Pricing page; its "See pricing" buttons link here.
 import Base from "../layouts/Base.astro";
 import Packages from "../components/Packages.astro";
 ---
 <Base title="Pricing | Colorteam" description="Colorteam Studio plans and agency packages for individuals, businesses and agencies, in one place." image="/img/og-2026.jpg" page="page-pricing" navCurrent="/pricing/">
-<div class="ct-page" id="page-pricing"><section class="section hero podcast-hero" id="pricing-top"><div aria-hidden="true" class="ct-hero-bg"><div class="ct-glow g"></div><div class="ct-glow p"></div><div class="ct-glow w"></div><div class="ct-grid"></div><div class="ct-noise"></div></div><div class="container w-layout-blockcontainer"><div class="hero-wrapper"><div class="inner-top-wrap"><div class="sub-title-wrap"><div class="new-text">Pricing</div><div class="inner-sub-title">Studio and agency</div><img alt="" class="inner-icon" src="/img/icons/arrow-right-lime.svg"/></div><h1 class="inner-title">Clear prices, <span class="ct-pink">one place</span></h1><p class="inner-details">Colorteam Studio plans for making on-brand posts yourself, and agency packages when you want our team to build it for you.</p><div class="inner-button-wrap"><a class="primary-button w-inline-block is-green" href="#agency-packages"><div class="primary-btn-wrap"><div class="primary-btn-text-wrap _01"><div>Studio plans</div><img alt="" class="primary-icon" src="/img/icons/arrow-up-right-dark.svg"/></div><div class="primary-btn-text-wrap _02"><div>Studio plans</div><img alt="" class="primary-icon" src="/img/icons/arrow-up-right-dark.svg"/></div><div class="primary-btn-bg"></div></div></a><a class="watch-button w-inline-block" href="#agency-packages"><div class="watch-btn-wrap"><div class="watch-btn-text">Agency packages</div></div><div class="watch-btn-bg"></div></a></div></div></div></div></section>
+<div class="ct-page" id="page-pricing"><section class="section hero podcast-hero" id="pricing-top"><div aria-hidden="true" class="ct-hero-bg"><div class="ct-glow g"></div><div class="ct-glow p"></div><div class="ct-glow w"></div><div class="ct-grid"></div><div class="ct-noise"></div></div><div class="container w-layout-blockcontainer"><div class="hero-wrapper"><div class="inner-top-wrap"><div class="sub-title-wrap"><div class="new-text">Pricing</div><div class="inner-sub-title">Studio and agency</div><img alt="" class="inner-icon" src="/img/icons/arrow-right-lime.svg"/></div><h1 class="inner-title">Clear prices, <span class="ct-pink">one place</span></h1><p class="inner-details">Colorteam Studio plans for making on-brand posts yourself, and agency packages when you want our team to build it for you.</p><div class="inner-button-wrap ct-pricing-hero-btns"><a class="ct-ph-btn is-lime" href="#studio-plans" data-jump-tab="studio"><span>Studio plans</span><img alt="" class="ct-ph-ico" src="/img/icons/arrow-up-right-dark.svg"/></a><a class="ct-ph-btn is-dark" href="#studio-plans" data-jump-tab="individuals"><span>Agency packages</span></a></div></div></div></div></section>
 <div id="agency-packages"><Packages /></div>
 </div>
 <style>
   #page-pricing h1.inner-title { font-size: var(--h2); letter-spacing: var(--ls-2xl); margin-top: 0; }
+  .ct-pricing-hero-btns { display: inline-flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; }
+  .ct-ph-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 196px;
+    height: 52px;
+    padding: 0 26px;
+    border-radius: 999px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    transition: transform 0.16s ease, filter 0.16s ease, background-color 0.16s ease;
+  }
+  .ct-ph-btn:hover { transform: translateY(-1px); }
+  .ct-ph-btn.is-lime { background: #D3EE8F; color: #0B0B0D; border: 1px solid #D3EE8F; }
+  .ct-ph-btn.is-lime:hover { filter: brightness(0.95); }
+  .ct-ph-btn.is-dark { background: #0B0B0D; color: #FFFFFF; border: 1px solid #0B0B0D; }
+  .ct-ph-btn.is-dark:hover { background: #1F2024; }
+  .ct-ph-ico { width: 16px; height: 16px; display: block; flex-shrink: 0; }
 </style>
+<script is:inline>
+  (function () {
+    document.querySelectorAll('[data-jump-tab]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = btn.getAttribute('data-jump-tab');
+        var tab = document.querySelector('[data-tab="' + target + '"]');
+        if (tab) tab.click();
+      });
+    });
+  })();
+</script>
 </Base>

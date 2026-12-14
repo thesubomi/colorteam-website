@@ -18,12 +18,13 @@ const tiers = [
     name: "Max", price: "Coming soon", setup: "", hot: false, soon: true,
     for: "Max returns when video ships in 2027, with video and a calendar built by Colorteam every month.",
     month: ["Video templates and workflows (2027)", "Monthly content calendar built by Colorteam", "Join the waitlist to hear when Max opens"],
-    cta: "Join the Max waitlist",
+    cta: "Join the waitlist",
   },
 ];
-const waitlist = "/#studio-waitlist";
-// `embedded`: the plans without their own section heading, for the Colorteam Studio tab of the Packages block (landing page and /pricing/).
-const { embedded = false } = Astro.props;
+// `embedded`: the plans without their own section heading, for the Colorteam Studio tab of the Packages block on /pricing/.
+// `landing`: Studio-only pricing block on the home page (D65, 14 Dec): 3 Studio tiers + "See all pricing" link to /pricing/, no agency tabs.
+const { embedded = false, landing = false } = Astro.props;
+const waitlist = landing ? "#studio-waitlist" : "/#studio-waitlist";
 const Wrap = embedded ? "div" : "section";
 ---
 <Wrap class:list={embedded ? ["ct-plans", "ct-plans-embed"] : ["section", "ct-plans"]} id={embedded ? undefined : "studio-plans"} aria-labelledby={embedded ? undefined : "ct-plans-h"}>
@@ -31,8 +32,8 @@ const Wrap = embedded ? "div" : "section";
     {embedded && <p class="ct-plans-embed-p">Every customer pays a one-time fee to get started (Studio Setup or a Brand Foundation), then a monthly plan. All prices in USD. Studio goes live 11 January 2027.</p>}
     {!embedded && <div class="ct-plans-head">
       <span class="ct-plans-pill">Colorteam Studio</span>
-      <h2 class="ct-plans-h" id="ct-plans-h">Your brand, turned into a <em>content system.</em></h2>
-      <p class="ct-plans-p">Every customer pays a one-time fee to get started (Studio Setup or a Brand Foundation), then a monthly plan. All prices in USD. Studio goes live 11 January 2027.</p>
+      <h2 class="ct-plans-h" id="ct-plans-h">{landing ? <>Three entry points into <em>the Studio.</em></> : <>Your brand, turned into a <em>content system.</em></>}</h2>
+      <p class="ct-plans-p">{landing ? "Choose the one that works best for you. Every customer pays a one-time fee to get started (Studio Setup or a Brand Foundation), then a monthly plan. All prices in USD. Studio goes live 11 January 2027." : "Every customer pays a one-time fee to get started (Studio Setup or a Brand Foundation), then a monthly plan. All prices in USD. Studio goes live 11 January 2027."}</p>
     </div>}
 
     <div class="ct-plans-tiers">
@@ -52,7 +53,7 @@ const Wrap = embedded ? "div" : "section";
       ))}
     </div>
 
-    <div class="ct-plans-two">
+    {!landing && <div class="ct-plans-two">
       <div class="ct-plans-box">
         <h3>No brand yet? Brand Foundation (one time)</h3>
         <p><b>Individual: $999.</b> For founders, creators and personal brands. First iteration in 3 to 4 working days.</p>
@@ -65,7 +66,10 @@ const Wrap = embedded ? "div" : "section";
         <p class="ct-plans-note">Brand Foundation and Studio Setup fees stay at full price. You only pay after your 30-minute demo.</p>
         <a class="ct-plans-btn primary" href={waitlist}>Join the waitlist</a>
       </div>
-    </div>
+    </div>}
+    {landing && <div class="ct-plans-all-wrap">
+      <a class="ct-plans-all-btn" href="/pricing/">See all pricing →</a>
+    </div>}
   </div>
 </Wrap>
 <style>
@@ -75,7 +79,7 @@ const Wrap = embedded ? "div" : "section";
   .ct-plans-h { margin: 18px 0 14px; font-size: clamp(32px, 4.2vw, 54px); line-height: 1.06; letter-spacing: -0.038em; font-weight: 700; color: #0B0B0D; }
   .ct-plans-h em { font-family: "Newsreader", Georgia, serif; font-style: italic; font-weight: 500; }
   .ct-plans-p { margin: 0 auto; max-width: 60ch; color: #57554D; font-size: clamp(15.5px, 1.2vw, 17px); line-height: 1.55; text-wrap: balance; }
-  .ct-plans-tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: start; }
+  .ct-plans-tiers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
   .ct-plans-tier { background: #FFFFFF; border: 1px solid #E3E1D8; border-radius: 24px; padding: 26px; display: flex; flex-direction: column; gap: 12px; }
   .ct-plans-tier.hot { border: 2px solid #0B0B0D; box-shadow: 0 22px 48px rgba(11,11,13,.10); }
   .ct-plans-tier-h { display: flex; align-items: center; gap: 10px; }
@@ -91,7 +95,7 @@ const Wrap = embedded ? "div" : "section";
   .ct-plans-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 14.5px; line-height: 1.4; }
   .ct-plans-list li { position: relative; padding-left: 22px; }
   .ct-plans-list li::before { content: ""; position: absolute; left: 2px; top: .45em; width: 10px; height: 6px; border-left: 2px solid #0B0B0D; border-bottom: 2px solid #0B0B0D; transform: rotate(-45deg); }
-  .ct-plans-btn { margin-top: 8px; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid #0B0B0D; color: #0B0B0D; font-size: 15px; font-weight: 600; text-decoration: none; transition: transform .16s ease, background .16s ease; }
+  .ct-plans-btn { margin-top: auto; padding-top: 0; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 1px solid #0B0B0D; color: #0B0B0D; font-size: 15px; font-weight: 600; text-decoration: none; transition: transform .16s ease, background .16s ease; }
   .ct-plans-btn:hover { transform: translateY(-1px); background: #0B0B0D; color: #FBFBFB; }
   .ct-plans-btn.primary { background: #D3EE8F; border-color: #D3EE8F; }
   .ct-plans-btn.primary:hover { background: #C6E27C; border-color: #C6E27C; color: #0B0B0D; }
@@ -109,4 +113,7 @@ const Wrap = embedded ? "div" : "section";
   @media (max-width: 991px) { .ct-plans-tiers { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin: 0 auto; } .ct-plans-two { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin: 16px auto 0; } }
   .ct-plans-embed { padding: 0; background: none; text-align: left; }
   .ct-plans-embed-p { margin: 0 auto 20px; max-width: 720px; text-align: center; font-size: 15px; line-height: 1.5; color: #57554D; }
+  .ct-plans-all-wrap { display: flex; justify-content: center; margin-top: 28px; }
+  .ct-plans-all-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 13px 26px; border-radius: 999px; border: 1px solid #0B0B0D; background: transparent; color: #0B0B0D; font-size: 15px; font-weight: 600; text-decoration: none; transition: transform .16s ease, background .16s ease, color .16s ease; }
+  .ct-plans-all-btn:hover { background: #0B0B0D; color: #FBFBFB; transform: translateY(-1px); }
 </style>

@@ -1,91 +1,128 @@
 ---
 // Colorteam Studio Waitlist — Section 2 (directly below Hero on colorteam.io)
-// Locked D45 spec: single form, no Studio toggle on home page until Mon 11 Jan 2027.
+// Redesigned per Isaac's 14 Dec 2026 mockup (D67): centered header + 2-column benefits/form layout.
 // Posts cross-origin to https://colorteam-waitlist.pages.dev/api/join (D1 + HubSpot EU portal 145992220).
 ---
 <section class="section ct-studio-wl" id="studio-waitlist" aria-labelledby="ct-wl-heading">
   <div class="container w-layout-blockcontainer">
-    <div class="ct-wl-shell">
-      <div class="ct-wl-copy">
-        <div class="ct-wl-eyebrow">
-          <span class="ct-wl-pill">Colorteam Studio · Waitlist</span>
-        </div>
-        <h2 class="ct-wl-h2" id="ct-wl-heading">
-          Your brand, turned into a <em>content system.</em>
-        </h2>
-        <p class="ct-wl-lead">
-          Most startups hit one of two walls: a brand that looks like everyone else's, or a brand they can't post from fast enough. Studio fixes both.
-        </p>
+    <div class="ct-wl-head">
+      <div class="ct-wl-eyebrow">
+        <span class="ct-wl-pill">
+          <span class="ct-wl-pill-dot" aria-hidden="true"></span>
+          Colorteam Studio
+        </span>
+      </div>
+      <h2 class="ct-wl-h2" id="ct-wl-heading">
+        Your brand, <em>turned into a<br />content system.</em>
+      </h2>
+      <p class="ct-wl-lead">
+        From brand setup to ready-to-post content, we give you the design system, templates and tools to create consistent, on-brand posts, week after week.
+      </p>
+    </div>
 
-        <ol class="ct-wl-steps">
-          <li>
-            <span class="ct-wl-step-n">1</span>
-            <div class="ct-wl-step-body">
-              <strong>Our designers build your templates</strong>
-              <p>From your brand guidelines. No guidelines yet? We build your brand first with a Brand Foundation.</p>
-            </div>
-          </li>
-          <li>
-            <span class="ct-wl-step-n">2</span>
-            <div class="ct-wl-step-body">
-              <strong>You make posts in minutes</strong>
-              <p>Edit stills and carousels on desktop or mobile, with Swatch, our AI, writing captions in your brand's voice. Or ask our team to build your month for you.</p>
-            </div>
-          </li>
-          <li>
-            <span class="ct-wl-step-n">3</span>
-            <div class="ct-wl-step-body">
-              <strong>Approve, download, post</strong>
-              <p>Approve on your phone, preview your Instagram grid, and download posts sized for each channel.</p>
-            </div>
-          </li>
-        </ol>
+    <div class="ct-wl-grid">
+      <div class="ct-wl-benefits">
+        <div class="ct-wl-bcard">
+          <span class="ct-wl-bico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />
+            </svg>
+          </span>
+          <div class="ct-wl-bbody">
+            <h3>Turn your brand into reusable templates</h3>
+            <p>Get a set of designer-built templates, made for your brand and ready to use.</p>
+          </div>
+        </div>
+
+        <div class="ct-wl-bcard">
+          <span class="ct-wl-bico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 2v4" /><path d="M16 2v4" />
+              <rect width="18" height="18" x="3" y="4" rx="2" />
+              <path d="M3 10h18" /><path d="m9 16 2 2 4-4" />
+            </svg>
+          </span>
+          <div class="ct-wl-bbody">
+            <h3>Plan and create content faster</h3>
+            <p>Build your content calendar in minutes, with AI tools to help with writing and planning.</p>
+          </div>
+        </div>
+
+        <div class="ct-wl-bcard">
+          <span class="ct-wl-bico" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" />
+              <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" />
+              <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" />
+            </svg>
+          </span>
+          <div class="ct-wl-bbody">
+            <h3>Stay consistent on every channel</h3>
+            <p>Every post follows your brand, so your content always looks like it's from the same brand playbook.</p>
+          </div>
+        </div>
 
         <div class="ct-wl-offer-box">
-          <div class="ct-wl-offer-label">Waitlist launch offer</div>
-          <p class="ct-wl-offer-main">20% off your monthly plan for your first three months when you start by 31 January 2027.</p>
-          <p class="ct-wl-offer-fine">Brand Foundation and Studio Setup fees stay at full price. <a href="/pricing/#studio-plans">See Studio pricing</a></p>
+          <span class="ct-wl-spark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+            </svg>
+          </span>
+          <div class="ct-wl-offer-body">
+            <div class="ct-wl-offer-label">FOUNDING 20 OFFER</div>
+            <p class="ct-wl-offer-main">
+              Lock in early access and get the Studio Setup fee ($330 or $490) waived. Limited to the <strong>first 20 sign-ups.</strong>
+            </p>
+          </div>
         </div>
       </div>
 
       <form class="ct-wl-card" id="ct-wl-form" novalidate>
         <div class="ct-wl-card-head">
           <h3>Join the Studio waitlist</h3>
-          <p>We'll email you a link to book a 30-minute demo with Subomi.</p>
+          <p>Be the first to know when Colorteam Studio goes live.</p>
         </div>
 
-        <label class="ct-wl-lbl" for="ct-wl-name">Your name *</label>
-        <input class="ct-wl-in" id="ct-wl-name" name="name" type="text" required autocomplete="name" maxlength="80" placeholder="Jane Doe" />
+        <label class="ct-wl-lbl" for="ct-wl-name">Full name <span class="ct-wl-req" aria-hidden="true">*</span></label>
+        <input class="ct-wl-in" id="ct-wl-name" name="name" type="text" required autocomplete="name" maxlength="80" placeholder="John Doe" />
 
-        <label class="ct-wl-lbl" for="ct-wl-email">Work email *</label>
-        <input class="ct-wl-in" id="ct-wl-email" name="email" type="email" required autocomplete="email" maxlength="160" placeholder="jane@company.com" />
+        <label class="ct-wl-lbl" for="ct-wl-email">Work email <span class="ct-wl-req" aria-hidden="true">*</span></label>
+        <input class="ct-wl-in" id="ct-wl-email" name="email" type="email" required autocomplete="email" maxlength="160" placeholder="john@company.com" />
 
         <div class="ct-wl-row2">
           <div>
-            <label class="ct-wl-lbl" for="ct-wl-company">Company *</label>
+            <label class="ct-wl-lbl" for="ct-wl-company">Company <span class="ct-wl-req" aria-hidden="true">*</span></label>
             <input class="ct-wl-in" id="ct-wl-company" name="company" type="text" required maxlength="120" placeholder="Acme Inc." />
           </div>
           <div>
             <label class="ct-wl-lbl" for="ct-wl-role">Role</label>
-            <input class="ct-wl-in" id="ct-wl-role" name="role" type="text" maxlength="80" placeholder="Founder, marketing lead…" />
+            <select class="ct-wl-in ct-wl-sel" id="ct-wl-role" name="role">
+              <option value="">Founder, Head of Marketing</option>
+              <option value="Founder / CEO">Founder / CEO</option>
+              <option value="Head of Marketing">Head of Marketing</option>
+              <option value="Marketing / Brand Manager">Marketing / Brand Manager</option>
+              <option value="Social Media Manager">Social Media Manager</option>
+              <option value="Designer / Creative Lead">Designer / Creative Lead</option>
+              <option value="Other">Other</option>
+            </select>
           </div>
         </div>
 
-        <label class="ct-wl-lbl">Do you already have brand guidelines? *</label>
-        <div class="ct-wl-choice" role="radiogroup" aria-label="Do you already have brand guidelines?">
+        <label class="ct-wl-lbl">Does your brand already have guidelines? <span class="ct-wl-req" aria-hidden="true">*</span></label>
+        <div class="ct-wl-choice" role="radiogroup" aria-label="Does your brand already have guidelines?">
           <label class="ct-wl-opt">
-            <input type="radio" name="has_guidelines" value="yes" required />
-            <span><strong>Yes, we have guidelines</strong><small>We'll set up your Studio</small></span>
+            <input type="radio" name="has_guidelines" value="yes" required checked />
+            <span>Yes, we have guidelines</span>
           </label>
           <label class="ct-wl-opt">
             <input type="radio" name="has_guidelines" value="no" required />
-            <span><strong>Not yet</strong><small>We'll build your brand first</small></span>
+            <span>No, we need Brand Foundation</span>
           </label>
         </div>
 
         <input class="ct-wl-hp" id="ct-wl-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
         <button class="ct-wl-btn" id="ct-wl-btn" type="submit">Join the waitlist</button>
-        <p class="ct-wl-under">Studio goes live 11 January 2027. You only pay after your demo.</p>
+        <p class="ct-wl-under">Waitlist open now. Studio goes live 11 January 2027.</p>
         <div class="ct-wl-msg" id="ct-wl-msg" role="status" aria-live="polite"></div>
       </form>
     </div>
@@ -96,207 +133,197 @@
   .ct-studio-wl {
     position: relative;
     background:
-      radial-gradient(640px 360px at 8% 12%, rgba(242, 176, 205, 0.24), transparent 68%),
-      radial-gradient(560px 320px at 92% 88%, rgba(211, 238, 143, 0.22), transparent 70%),
-      #F5F4EF;
-    color: #0B0B0D;
-    padding: clamp(56px, 7vw, 104px) 0;
-    border-top: 1px solid #DEDCD0;
-    border-bottom: 1px solid #DEDCD0;
+      radial-gradient(680px 440px at 8% 18%, rgba(211, 238, 143, 0.20), transparent 68%),
+      radial-gradient(640px 420px at 90% 92%, rgba(211, 238, 143, 0.16), transparent 70%),
+      #F7F7F3;
+    color: #111214;
+    padding: clamp(64px, 8vw, 108px) 0;
+    border-top: 1px solid #E6E5DD;
+    border-bottom: 1px solid #E6E5DD;
   }
-  .ct-wl-shell {
-    display: grid;
-    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
-    gap: clamp(32px, 5vw, 72px);
-    align-items: center;
+  .ct-wl-head {
+    max-width: 720px;
+    margin: 0 auto clamp(36px, 4.5vw, 52px);
+    text-align: center;
   }
   .ct-wl-eyebrow {
     display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 18px;
+    justify-content: center;
+    margin-bottom: 20px;
   }
   .ct-wl-pill {
     display: inline-flex;
     align-items: center;
+    gap: 8px;
     padding: 7px 16px;
     border-radius: 999px;
-    background: #D3EE8F;
-    color: #0B0B0D;
-    font-size: 13.5px;
+    background: #CEEE74;
+    color: #111214;
+    font-size: 13px;
     font-weight: 600;
     letter-spacing: -0.01em;
   }
-  .ct-wl-date {
-    display: inline-flex;
-    align-items: center;
-    padding: 5px 12px;
+  .ct-wl-pill-dot {
+    width: 7px;
+    height: 7px;
     border-radius: 999px;
-    border: 1px solid rgba(11, 11, 13, 0.16);
-    background: rgba(251, 251, 251, 0.72);
-    color: #57554D;
-    font-size: 12.5px;
-    font-weight: 500;
+    background: #55861D;
+    flex-shrink: 0;
   }
   .ct-wl-h2 {
     font-family: var(--font, "Inter", sans-serif);
-    font-size: clamp(34px, 4.4vw, 56px);
-    line-height: 1.06;
-    letter-spacing: -0.038em;
+    font-size: clamp(34px, 4.6vw, 56px);
+    line-height: 1.08;
+    letter-spacing: -0.036em;
     font-weight: 700;
-    color: #0B0B0D;
+    color: #111214;
     margin: 0 0 18px;
   }
   .ct-wl-h2 em {
     font-family: "Newsreader", Georgia, serif;
     font-style: italic;
-    font-weight: 500;
-    color: #0B0B0D;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    color: #111214;
   }
   .ct-wl-lead {
-    font-size: clamp(15.5px, 1.25vw, 17.5px);
+    font-size: clamp(15.5px, 1.25vw, 17px);
     line-height: 1.58;
-    color: #57554D;
-    max-width: 52ch;
-    margin: 0 0 24px;
-  }
-  .ct-wl-steps {
-    list-style: none;
-    margin: 0 0 18px;
-    padding: 0;
-    display: grid;
-    gap: 12px;
+    color: #666660;
     max-width: 56ch;
+    margin: 0 auto;
+    text-wrap: balance;
   }
-  .ct-wl-steps li {
+  .ct-wl-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(22px, 2.8vw, 32px);
+    max-width: 1020px;
+    margin: 0 auto;
+    align-items: stretch;
+  }
+  .ct-wl-benefits {
     display: flex;
-    gap: 14px;
-    align-items: flex-start;
-    background: #FFFFFF;
-    border: 1px solid rgba(11, 11, 13, 0.08);
-    border-radius: 16px;
-    padding: 16px 20px;
-    box-shadow: 0 2px 8px rgba(11, 11, 13, 0.03);
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
   }
-  .ct-wl-step-n {
-    flex: 0 0 auto;
-    width: 28px;
-    height: 28px;
+  .ct-wl-bcard {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: #FFFFFF;
+    border: 1px solid rgba(17, 18, 20, 0.05);
+    border-radius: 20px;
+    padding: 22px 24px;
+    box-shadow: 0 4px 18px rgba(17, 18, 20, 0.03);
+    flex: 1 1 auto;
+  }
+  .ct-wl-bico {
+    width: 48px;
+    height: 48px;
     border-radius: 999px;
-    background: #0B0B0D;
-    color: #D3EE8F;
-    font-size: 13px;
-    font-weight: 700;
+    background: #EDF7D5;
+    color: #111214;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    margin-top: 1px;
+    flex-shrink: 0;
   }
-  .ct-wl-step-body {
+  .ct-wl-bbody {
     min-width: 0;
   }
-  .ct-wl-step-body strong {
-    display: block;
-    font-size: 15px;
+  .ct-wl-bbody h3 {
+    margin: 0 0 5px;
+    font-size: 16px;
     font-weight: 700;
     letter-spacing: -0.015em;
-    color: #0B0B0D;
-    margin-bottom: 3px;
+    line-height: 1.3;
+    color: #111214;
   }
-  .ct-wl-step-body p {
+  .ct-wl-bbody p {
     margin: 0;
-    font-size: 13.5px;
+    font-size: 14px;
     line-height: 1.5;
-    color: #57554D;
+    color: #666660;
   }
   .ct-wl-offer-box {
-    background: #0B0B0D;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: #111214;
     color: #FFFFFF;
-    border-radius: 16px;
-    padding: 20px 22px;
-    max-width: 56ch;
-  }
-  .ct-wl-offer-label {
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: #D3EE8F;
-    margin-bottom: 8px;
-  }
-  .ct-wl-offer-main {
-    margin: 0 0 8px;
-    font-size: 16.5px;
-    font-weight: 600;
-    line-height: 1.4;
-    letter-spacing: -0.01em;
-    color: #FFFFFF;
-  }
-  .ct-wl-offer-fine {
-    margin: 0;
-    font-size: 12.5px;
-    line-height: 1.45;
-    color: rgba(255, 255, 255, 0.62);
-  }
-  .ct-wl-offer-fine a { color: #D3EE8F; font-weight: 600; text-underline-offset: 2px; }
-  .ct-wl-card {
-    background: #FFFFFF;
-    border: 1px solid rgba(11, 11, 13, 0.08);
     border-radius: 20px;
-    padding: clamp(24px, 3vw, 32px);
-    box-shadow: 0 20px 56px rgba(11, 11, 13, 0.06);
+    padding: 22px 24px;
+  }
+  .ct-wl-spark {
+    width: 40px;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #CEEE74;
+    flex-shrink: 0;
+  }
+  .ct-wl-offer-body {
     min-width: 0;
   }
-  .ct-wl-card-head {
+  .ct-wl-offer-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #CEEE74;
+    margin-bottom: 6px;
+  }
+  .ct-wl-offer-main {
+    margin: 0;
+    font-size: 14.5px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.86);
+  }
+  .ct-wl-offer-main strong {
+    color: #CEEE74;
+    font-weight: 700;
+  }
+  .ct-wl-card {
+    background: #FFFFFF;
+    border: 1px solid rgba(17, 18, 20, 0.05);
+    border-radius: 24px;
+    padding: clamp(26px, 3vw, 34px);
+    box-shadow: 0 10px 36px rgba(17, 18, 20, 0.045);
+    min-width: 0;
     display: flex;
     flex-direction: column;
-    gap: 5px;
-    margin-bottom: 18px;
-    padding-bottom: 16px;
-    border-bottom: 1px solid #ECEAE2;
+  }
+  .ct-wl-card-head {
+    margin-bottom: 22px;
   }
   .ct-wl-card-head h3 {
-    margin: 0;
-    font-size: 20px;
+    margin: 0 0 6px;
+    font-size: 23px;
     font-weight: 700;
     letter-spacing: -0.025em;
-    color: #0B0B0D;
+    color: #111214;
   }
   .ct-wl-card-head p {
     margin: 0;
-    font-size: 13.5px;
+    font-size: 14.5px;
     line-height: 1.45;
-    color: #57554D;
-  }
-  .ct-wl-opt small {
-    display: block;
-    font-size: 12px;
-    color: #57554D;
-    margin-top: 2px;
-    line-height: 1.35;
-  }
-  .ct-wl-opt strong {
-    display: block;
-    font-weight: 600;
-    font-size: 13.5px;
-    line-height: 1.3;
-  }
-  .ct-wl-under {
-    margin: 12px 0 0;
-    font-size: 12.5px;
-    line-height: 1.5;
-    color: #57554D;
-    text-align: center;
+    color: #666660;
   }
   .ct-wl-lbl {
     display: block;
     font-size: 13px;
-    font-weight: 500;
-    color: #57554D;
-    margin: 14px 0 6px;
+    font-weight: 600;
+    color: #111214;
+    margin: 16px 0 7px;
   }
-  .ct-wl-card .ct-wl-lbl:first-of-type,
+  .ct-wl-req {
+    color: #D92D20;
+  }
+  .ct-wl-card > .ct-wl-lbl:first-of-type,
   .ct-wl-row2 .ct-wl-lbl {
     margin-top: 0;
   }
@@ -304,52 +331,81 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 12px;
-    margin-top: 14px;
+    margin-top: 16px;
   }
   .ct-wl-in {
     width: 100%;
-    padding: 11px 13px;
-    font-size: 15px;
+    height: 46px;
+    padding: 0 14px;
+    font-size: 14.5px;
     line-height: 1.4;
-    color: #0B0B0D;
+    color: #111214;
     background: #FFFFFF;
-    border: 1px solid rgba(11, 11, 13, 0.16);
+    border: 1px solid #DFDFD9;
     border-radius: 12px;
-    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    box-sizing: border-box;
+    transition: border-color 0.16s ease, box-shadow 0.16s ease;
+  }
+  .ct-wl-in::placeholder {
+    color: #9A9A93;
   }
   .ct-wl-in:focus {
     outline: none;
-    border-color: #0B0B0D;
-    box-shadow: 0 0 0 3px rgba(242, 176, 205, 0.35);
+    border-color: #111214;
+    box-shadow: 0 0 0 3px rgba(206, 238, 116, 0.45);
+  }
+  .ct-wl-sel {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    padding: 0 38px 0 14px !important;
+    font-size: 13.5px;
+    line-height: 44px;
+    background-color: #FFFFFF !important;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23111214' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") !important;
+    background-repeat: no-repeat !important;
+    background-position: right 12px center !important;
+    background-size: 16px !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: pointer;
+    color: #111214;
+  }
+  .ct-wl-sel:has(option[value=""]:checked) {
+    color: #9A9A93;
   }
   .ct-wl-choice {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 8px;
+    gap: 12px;
   }
   .ct-wl-opt {
     margin: 0;
     display: flex;
-    align-items: flex-start;
-    gap: 9px;
-    padding: 11px 12px;
-    border: 1px solid rgba(11, 11, 13, 0.16);
-    border-radius: 12px;
+    align-items: center;
+    gap: 11px;
+    padding: 14px 16px;
+    border: 1px solid #DFDFD9;
+    border-radius: 14px;
     background: #FFFFFF;
-    color: #0B0B0D;
+    color: #111214;
     font-size: 13.5px;
+    font-weight: 600;
     line-height: 1.35;
     cursor: pointer;
     transition: border-color 0.16s ease, background 0.16s ease;
   }
   .ct-wl-opt:has(input:checked) {
-    border-color: #0B0B0D;
-    background: #F5F4EF;
+    border-color: #111214;
+    background: #FAFAF7;
   }
   .ct-wl-opt input {
-    accent-color: #0B0B0D;
+    accent-color: #111214;
+    width: 16px;
+    height: 16px;
     flex-shrink: 0;
-    margin-top: 3px;
+    margin: 0;
   }
   .ct-wl-hp {
     position: absolute;
@@ -357,25 +413,32 @@
   }
   .ct-wl-btn {
     width: 100%;
-    height: 48px;
-    margin-top: 20px;
+    height: 50px;
+    margin-top: 22px;
     border: 0;
     border-radius: 999px;
-    background: #0B0B0D;
-    color: #FBFBFB;
+    background: #111214;
+    color: #FFFFFF;
     font-size: 15px;
     font-weight: 600;
     cursor: pointer;
     transition: transform 0.16s ease, opacity 0.16s ease, background 0.16s ease;
   }
   .ct-wl-btn:hover {
-    background: #1A1820;
+    background: #232428;
     transform: translateY(-1px);
   }
   .ct-wl-btn[disabled] {
     opacity: 0.55;
     cursor: default;
     transform: none;
+  }
+  .ct-wl-under {
+    margin: 14px 0 0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #7A7A74;
+    text-align: center;
   }
   .ct-wl-msg {
     margin-top: 16px;
@@ -389,7 +452,7 @@
     border: 1px solid #C9DFBF;
     border-radius: 16px;
     padding: 22px 20px;
-    color: #0B0B0D;
+    color: #111214;
     text-align: center;
   }
   .ct-wl-msg.err {
@@ -413,8 +476,8 @@
     width: 32px;
     height: 32px;
     border-radius: 999px;
-    background: #D3EE8F;
-    color: #0B0B0D;
+    background: #CEEE74;
+    color: #111214;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -426,7 +489,7 @@
     font-size: 17px;
     font-weight: 700;
     letter-spacing: -0.02em;
-    color: #0B0B0D;
+    color: #111214;
   }
   .ct-wl-msg :global(.ct-wl-ok-body) {
     margin: 0 auto;
@@ -443,8 +506,8 @@
     margin: 16px auto 0;
     padding: 12px 24px;
     border-radius: 999px;
-    background: #D3EE8F;
-    color: #0B0B0D !important;
+    background: #CEEE74;
+    color: #111214 !important;
     font-size: 14.5px;
     font-weight: 600;
     text-decoration: none !important;
@@ -454,9 +517,10 @@
     filter: brightness(0.96);
     transform: translateY(-1px);
   }
-  @media (max-width: 960px) {
-    .ct-wl-shell {
+  @media (max-width: 920px) {
+    .ct-wl-grid {
       grid-template-columns: 1fr;
+      max-width: 580px;
     }
   }
   @media (max-width: 560px) {
@@ -464,9 +528,10 @@
     .ct-wl-choice {
       grid-template-columns: 1fr;
     }
-    .ct-wl-card-head {
-      flex-direction: column;
-      gap: 4px;
+    .ct-wl-bcard,
+    .ct-wl-offer-box {
+      padding: 18px 20px;
+      gap: 14px;
     }
   }
 </style>
