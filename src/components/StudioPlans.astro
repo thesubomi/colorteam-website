@@ -22,14 +22,18 @@ const tiers = [
   },
 ];
 const waitlist = "/#studio-waitlist";
+// `embedded`: the plans without their own section heading, for the Colorteam Studio tab of the Packages block (landing page and /pricing/).
+const { embedded = false } = Astro.props;
+const Wrap = embedded ? "div" : "section";
 ---
-<section class="section ct-plans" id="studio-plans" aria-labelledby="ct-plans-h">
-  <div class="container w-layout-blockcontainer">
-    <div class="ct-plans-head">
+<Wrap class:list={embedded ? ["ct-plans", "ct-plans-embed"] : ["section", "ct-plans"]} id={embedded ? undefined : "studio-plans"} aria-labelledby={embedded ? undefined : "ct-plans-h"}>
+  <div class:list={embedded ? [] : ["container", "w-layout-blockcontainer"]}>
+    {embedded && <p class="ct-plans-embed-p">Every customer pays a one-time fee to get started (Studio Setup or a Brand Foundation), then a monthly plan. All prices in USD. Studio goes live 11 January 2027.</p>}
+    {!embedded && <div class="ct-plans-head">
       <span class="ct-plans-pill">Colorteam Studio</span>
       <h2 class="ct-plans-h" id="ct-plans-h">Your brand, turned into a <em>content system.</em></h2>
       <p class="ct-plans-p">Every customer pays a one-time fee to get started (Studio Setup or a Brand Foundation), then a monthly plan. All prices in USD. Studio goes live 11 January 2027.</p>
-    </div>
+    </div>}
 
     <div class="ct-plans-tiers">
       {tiers.map((t) => (
@@ -63,7 +67,7 @@ const waitlist = "/#studio-waitlist";
       </div>
     </div>
   </div>
-</section>
+</Wrap>
 <style>
   .ct-plans { background: radial-gradient(640px 360px at 8% 10%, rgba(242,176,205,.22), transparent 68%), radial-gradient(560px 320px at 92% 92%, rgba(211,238,143,.22), transparent 70%), #F5F4EF; color: #0B0B0D; padding: clamp(56px, 7vw, 104px) 0; }
   .ct-plans-head { max-width: 760px; margin: 0 auto clamp(28px, 4vw, 44px); text-align: center; }
@@ -103,4 +107,6 @@ const waitlist = "/#studio-waitlist";
   .ct-plans-box.dark .ct-plans-note { color: #B9B7AE; }
   .ct-plans-box.dark .ct-plans-btn { align-self: flex-start; }
   @media (max-width: 991px) { .ct-plans-tiers { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin: 0 auto; } .ct-plans-two { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin: 16px auto 0; } }
+  .ct-plans-embed { padding: 0; background: none; text-align: left; }
+  .ct-plans-embed-p { margin: 0 auto 20px; max-width: 720px; text-align: center; font-size: 15px; line-height: 1.5; color: #57554D; }
 </style>
