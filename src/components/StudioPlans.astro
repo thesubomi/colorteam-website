@@ -29,7 +29,7 @@ const Wrap = embedded ? "div" : "section";
 ---
 <Wrap class:list={embedded ? ["ct-plans", "ct-plans-embed"] : ["section", "ct-plans"]} id={embedded ? undefined : "studio-plans"} aria-labelledby={embedded ? undefined : "ct-plans-h"}>
   <div class:list={embedded ? [] : ["container", "w-layout-blockcontainer"]}>
-    {embedded && <p class="ct-plans-embed-p">Every customer pays a one-time fee to get started (Studio Setup or a Brand Foundation), then a monthly plan. All prices in USD. Studio goes live 11 January 2027.</p>}
+    {embedded && <p class="ct-plans-embed-p">Every customer pays a one-time fee to get started (Studio Setup or a Brand Foundation), then a monthly plan. All prices in USD. <strong>Studio goes live 11 January 2027.</strong></p>}
     {!embedded && <div class="ct-plans-head">
       <span class="ct-plans-pill">Colorteam Studio</span>
       <h2 class="ct-plans-h" id="ct-plans-h">{landing ? <>Three entry points<br /><em>into the Studio.</em></> : <>Your brand, turned into a <em>content system.</em></>}</h2>
@@ -114,6 +114,7 @@ const Wrap = embedded ? "div" : "section";
   @media (max-width: 991px) { .ct-plans-tiers { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin: 0 auto; } .ct-plans-two { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin: 16px auto 0; } }
   .ct-plans-embed { padding: 0; background: none; text-align: left; }
   .ct-plans-embed-p { margin: 0 auto 20px; max-width: 720px; text-align: center; font-size: 15px; line-height: 1.5; color: #57554D; }
+  .ct-plans-embed-p strong { font-weight: 700; color: #0B0B0D; }
   .ct-plans-all-wrap { display: flex; justify-content: center; margin-top: 28px; }
   .ct-plans-all-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 13px 26px; border-radius: 999px; border: 1px solid #0B0B0D; background: transparent; color: #0B0B0D; font-size: 15px; font-weight: 600; text-decoration: none; transition: transform .16s ease, background .16s ease, color .16s ease; }
   .ct-plans-all-btn:hover { background: #0B0B0D; color: #FBFBFB; transform: translateY(-1px); }
