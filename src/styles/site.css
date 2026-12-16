@@ -179,7 +179,7 @@ body{background-color:var(--white);font-family:var(--font);color:var(--dark-colo
 .feedback-wrap{margin-top:var(--gap-3xl)}
 .future-v3-number-overflow{overflow:hidden;height:110px}
 .blog-v1-author-pst{color:var(--dark-gray)}
-.footer-social-wrap{display:flex;flex-direction:column;justify-content:flex-start;flex-wrap:nowrap;align-items:flex-start;grid-column-gap:42px;grid-row-gap:42px}
+.footer-social-wrap{display:grid;grid-template-columns:repeat(2,max-content);justify-content:flex-start;align-items:center;grid-column-gap:32px;grid-row-gap:28px}
 .work-card-wrap{display:flex;max-height:700px;flex-direction:column;flex-wrap:nowrap;grid-column-gap:var(--gap-m);grid-row-gap:var(--gap-m);border-top-left-radius:var(--gap-s);border-top-right-radius:var(--gap-s);border-bottom-left-radius:var(--gap-s);border-bottom-right-radius:var(--gap-s);background-color:var(--white)}
 .marketing-image{height:138px}
 .future-v3-all-number{display:flex}
